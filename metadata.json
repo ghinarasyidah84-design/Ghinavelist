@@ -1,0 +1,6 @@
+{
+  "name": "Ghinavelist",
+  "description": "Professional AI-powered novel per-chapter publisher and writer tool with rich characters backstory builder, reader statistics prediction, and scientific research validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
